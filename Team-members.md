@@ -15,3 +15,6 @@
 ***
 **ชลกร ชักชวน 650612081** `PROGRAMMER` `TESTER`
 > รับผิดชอบการเขียนโปรแกรมส่วนของมอนสเตอร์และทดสอบความเสถียรของเกม
+<img src="https://user-images.githubusercontent.com/110968305/192150275-2d246e2f-d1aa-4c9d-92df-17d71790a56a.jpg" width=25% height=25%>
+
+
