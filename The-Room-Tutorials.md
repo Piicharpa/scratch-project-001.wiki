@@ -12,7 +12,10 @@
   `กด ลูกศรชี้ไปทางซ้าย เพื่อหันซ้าย` 
   `กด ลูกศรชี้ไปทางขวา เพื่อหันขวา `
 
-![Screenshot (26)](https://user-images.githubusercontent.com/110968305/192099465-26e36858-7ae8-488c-9cd3-4400ec75d6fa.png)
+<p align="center">
+<img width="700" src="https://user-images.githubusercontent.com/110968305/192099465-26e36858-7ae8-488c-9cd3-4400ec75d6fa.png">
+</p>
+
 
 
 
@@ -29,7 +32,10 @@
 
 **โปรดระวังประตูหลอกให้ดีมันจะนำเชื้อโรคที่ไม่มีทางรักษามาให้ท่าน**
 
-![Screenshot (31)](https://user-images.githubusercontent.com/110968305/192099673-3cd32a55-6787-4810-8978-ad81fabeac20.png)
+<p align="center">
+<img width="700" src="https://user-images.githubusercontent.com/110968305/192099673-3cd32a55-6787-4810-8978-ad81fabeac20.png">
+</p>
+
 
 ## GAME LINK
 https://scratch.mit.edu/projects/731341658
